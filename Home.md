@@ -25,4 +25,7 @@ It was created to:
 
 # How Xero Works
 1. Write a `.xero` script.  
-2. Compile it:
+2. Compile it: xero file.xero
+3. The compiler generates `output.js`.  
+4. Run the bot:
+
